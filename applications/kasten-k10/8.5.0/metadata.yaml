@@ -1,4 +1,4 @@
-apiVersion: apps.kommander.nutanix.com/v1alpha1
+apiVersion: apps.kommander.d2iq.io/v1alpha3
 kind: AppMetadata
 metadata:
   name: kasten-k10
