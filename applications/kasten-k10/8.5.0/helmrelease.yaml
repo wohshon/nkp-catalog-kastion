@@ -10,16 +10,16 @@ spec:
       sourceRef:
         kind: HelmRepository
         name: kasten-k10
-  # Kasten must be installed in its own namespace
-  targetNamespace: kasten-io
+        namespace: kommander
+  interval: 15m
   install:
     createNamespace: true
+  targetNamespace: kasten-io
   values:
-    # This enables the dashboard service
     auth:
       tokenAuth:
         enabled: true
     externalGateway:
       enabled: true
     service:
-      type: LoadBalancer # Change to NodePort if you don't have a LoadBalancer
+      type: LoadBalancer

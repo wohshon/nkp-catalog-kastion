@@ -1,12 +1,8 @@
-apiVersion: v1
+apiVersion: apps.kommander.nutanix.com/v1alpha1
 kind: AppMetadata
 metadata:
   name: kasten-k10
-  version: 8.5.0
 spec:
-  chartName: k10
-  # The public Kasten Helm repository
-  repository: https://charts.kasten.io/
-  description: "Enterprise-grade backup and disaster recovery for Kubernetes."
   displayName: "Veeam Kasten K10"
-  icon: https://raw.githubusercontent.com/kanisterio/kanister/master/docs/img/kasten_logo.png
+  version: 8.5.0
+  iconUri: https://raw.githubusercontent.com/kanisterio/kanister/master/docs/img/kasten_logo.png
